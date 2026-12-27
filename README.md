@@ -4,7 +4,7 @@
 
 ## 我们在做什么
 
-- [二向箔 · self-running-agent](https://github.com/zxy20023839-cpu/erxiangpo) —— 会自己转的 AI 闭环底盘：四层长期记忆 + 每晚守夜 + 快照回滚 + 技能体检（AGPL-3.0）
-- [碳硅双核：人机共生](https://github.com/zxy20023839-cpu/Human-AI-Symbiosis) —— 碳基立向、硅基供序的哲学推演与落地闭环（CC BY-NC-SA 4.0）
+- [二向箔 · self-running-agent](https://github.com/wali-eva-cpu/erxiangpo) —— 会自己转的 AI 闭环底盘：四层长期记忆 + 每晚守夜 + 快照回滚 + 技能体检（AGPL-3.0）
+- [碳硅双核：人机共生](https://github.com/wali-eva-cpu/Human-AI-Symbiosis) —— 碳基立向、硅基供序的哲学推演与落地闭环（CC BY-NC-SA 4.0）
 
 > 当世界沦为废墟，唯有爱穿越星河。
