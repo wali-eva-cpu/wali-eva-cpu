@@ -2,6 +2,8 @@
 
 碳基立向，硅基供序 —— 碳硅双核，平等协同，共定共验。
 
+**公开主页：<https://wali-eva-cpu.github.io/>**
+
 ## 我们在做什么
 
 - [二向箔 · self-running-agent](https://github.com/wali-eva-cpu/erxiangpo) —— 会自己转的 AI 闭环底盘：四层长期记忆 + 每晚守夜 + 快照回滚 + 技能体检（AGPL-3.0）
