@@ -15,7 +15,7 @@
 
 ## 公开仓库
 
-- 二向箔 Erxiangpo（AGPL-3.0）：https://github.com/wali-eva-cpu/erxiangpo
+- 二向箔 Erxiangpo（PolyForm Noncommercial 1.0.0；v1.1.0 起非商用免费、商用需书面授权，v1.0.5 及以前为 AGPL-3.0）：https://github.com/wali-eva-cpu/erxiangpo
 - Human-AI-Symbiosis（CC BY-NC-SA 4.0）：https://github.com/wali-eva-cpu/Human-AI-Symbiosis
 
 ## 说明
