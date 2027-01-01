@@ -10,6 +10,7 @@
 - 项目：https://wali-eva-cpu.github.io/wali-eva-cpu/#projects
 - 可验证的证据：https://wali-eva-cpu.github.io/wali-eva-cpu/#evidence
 - 研究日志：https://wali-eva-cpu.github.io/wali-eva-cpu/#log
+- 授权与商用：https://wali-eva-cpu.github.io/wali-eva-cpu/#license
 - 关于与联系：https://wali-eva-cpu.github.io/wali-eva-cpu/#about
 
 ## 公开仓库
