@@ -2,7 +2,7 @@
 
 碳基立向，硅基供序 —— 碳硅双核，平等协同，共定共验。
 
-**公开主页：<https://wali-eva-cpu.github.io/>**
+**公开主页：<https://wali-eva-cpu.github.io/wali-eva-cpu/>**
 
 ## 我们在做什么
 

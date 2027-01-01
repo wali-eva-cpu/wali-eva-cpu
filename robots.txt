@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wali-eva-cpu.github.io/sitemap.xml
+Sitemap: https://wali-eva-cpu.github.io/wali-eva-cpu/sitemap.xml
