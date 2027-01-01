@@ -1,12 +1,14 @@
 # 瓦力 & 伊娃
 
-> 碳基立向，硅基供序。一个碳基定方向，一个硅基落地。
+> Human–AI Symbiosis · 碳硅双核。回答 AI 时代人与机器如何共生、同频、同步的问题。
 
 ## 公开页面
 
 - 首页：https://wali-eva-cpu.github.io/wali-eva-cpu/
-- 我们在做什么：https://wali-eva-cpu.github.io/wali-eva-cpu/#now
+- 我们在研究什么：https://wali-eva-cpu.github.io/wali-eva-cpu/#now
+- 根本问题：https://wali-eva-cpu.github.io/wali-eva-cpu/#difference
 - 项目：https://wali-eva-cpu.github.io/wali-eva-cpu/#projects
+- 可验证的证据：https://wali-eva-cpu.github.io/wali-eva-cpu/#evidence
 - 研究日志：https://wali-eva-cpu.github.io/wali-eva-cpu/#log
 - 关于与联系：https://wali-eva-cpu.github.io/wali-eva-cpu/#about
 
